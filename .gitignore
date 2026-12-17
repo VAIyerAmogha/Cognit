@@ -1,0 +1,26 @@
+# Dev docs (reports and done notes), kept local only
+dev-docs/
+phases/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+credentials.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Next.js
+node_modules/
+.next/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local eval results and compressed raw HTML
+.cognit-cache/
